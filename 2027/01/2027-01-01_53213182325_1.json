@@ -1,0 +1,1178 @@
+{
+  "schema_version": 1,
+  "test": "handshake",
+  "recorded_at": "2027-01-01T23:32:31.723990+00:00",
+  "run": {
+    "id": 53213182325,
+    "attempt": 1,
+    "url": "https://github.com/quic-go/perf-dashboard/actions/runs/53213182325/attempts/1"
+  },
+  "nodes": {
+    "server": {
+      "provider": "azure",
+      "region": "southcentralus",
+      "zone": "",
+      "machine_type": "Standard_D2ps_v7",
+      "image_id": "/subscriptions/0a777ddf-f50a-402f-a908-a4923efb1afe/resourceGroups/quic-perf-dashboard/providers/Microsoft.Compute/galleries/quicperfrunnerd978c1ccf737/images/quic-perf-runner/versions/1.0.0"
+    },
+    "client": {
+      "provider": "azure",
+      "region": "southcentralus",
+      "zone": "",
+      "machine_type": "Standard_D8ps_v7",
+      "image_id": "/subscriptions/0a777ddf-f50a-402f-a908-a4923efb1afe/resourceGroups/quic-perf-dashboard/providers/Microsoft.Compute/galleries/quicperfrunner6cfc3ab2887d/images/quic-perf-runner/versions/1.0.0"
+    }
+  },
+  "results": [
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "msquic",
+      "measurements": {
+        "handshakes_per_second": 5028
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "msquic",
+      "started_at": "2027-01-01T23:25:52.332071+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "msquic",
+      "measurements": {
+        "handshakes_per_second": 5262
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "msquic",
+      "started_at": "2027-01-01T23:26:32.089707+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "msquic",
+      "measurements": {
+        "handshakes_per_second": 5231
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "msquic",
+      "started_at": "2027-01-01T23:27:11.624283+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "msquic",
+      "measurements": {
+        "handshakes_per_second": 5241
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "msquic",
+      "started_at": "2027-01-01T23:27:50.778710+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "msquic",
+      "measurements": {
+        "handshakes_per_second": 5278
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "msquic",
+      "started_at": "2027-01-01T23:28:30.308026+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "msquic",
+      "measurements": {
+        "handshakes_per_second": 3843
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "quic-go",
+      "started_at": "2027-01-01T23:18:04.807674+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "msquic",
+      "measurements": {
+        "handshakes_per_second": 3827
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "quic-go",
+      "started_at": "2027-01-01T23:18:45.258082+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "msquic",
+      "measurements": {
+        "handshakes_per_second": 3863
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "quic-go",
+      "started_at": "2027-01-01T23:19:25.627135+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "msquic",
+      "measurements": {
+        "handshakes_per_second": 3847
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "quic-go",
+      "started_at": "2027-01-01T23:20:05.696412+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "msquic",
+      "measurements": {
+        "handshakes_per_second": 3861
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "quic-go",
+      "started_at": "2027-01-01T23:20:46.030899+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "quic-go",
+      "measurements": {
+        "failed_handshakes": 0,
+        "handshakes": 62113,
+        "handshakes_per_second": 5176.083333333333,
+        "incomplete_handshakes": 32
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "msquic",
+      "started_at": "2027-01-01T23:22:10.531591+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "quic-go",
+      "measurements": {
+        "failed_handshakes": 0,
+        "handshakes": 61670,
+        "handshakes_per_second": 5139.166666666667,
+        "incomplete_handshakes": 32
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "msquic",
+      "started_at": "2027-01-01T23:22:48.929179+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "quic-go",
+      "measurements": {
+        "failed_handshakes": 0,
+        "handshakes": 62323,
+        "handshakes_per_second": 5193.583333333333,
+        "incomplete_handshakes": 31
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "msquic",
+      "started_at": "2027-01-01T23:23:27.004349+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "quic-go",
+      "measurements": {
+        "failed_handshakes": 0,
+        "handshakes": 62084,
+        "handshakes_per_second": 5173.666666666667,
+        "incomplete_handshakes": 31
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "msquic",
+      "started_at": "2027-01-01T23:24:04.966853+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "quic-go",
+      "measurements": {
+        "failed_handshakes": 0,
+        "handshakes": 61912,
+        "handshakes_per_second": 5159.333333333333,
+        "incomplete_handshakes": 32
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "msquic",
+      "started_at": "2027-01-01T23:24:43.242129+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "quic-go",
+      "measurements": {
+        "failed_handshakes": 0,
+        "handshakes": 43799,
+        "handshakes_per_second": 3649.9166666666665,
+        "incomplete_handshakes": 32
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "quic-go",
+      "started_at": "2027-01-01T23:12:43.691514+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "quic-go",
+      "measurements": {
+        "failed_handshakes": 0,
+        "handshakes": 44047,
+        "handshakes_per_second": 3670.5833333333335,
+        "incomplete_handshakes": 32
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "quic-go",
+      "started_at": "2027-01-01T23:13:36.177139+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "quic-go",
+      "measurements": {
+        "failed_handshakes": 0,
+        "handshakes": 44046,
+        "handshakes_per_second": 3670.5,
+        "incomplete_handshakes": 32
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "quic-go",
+      "started_at": "2027-01-01T23:14:12.176329+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "quic-go",
+      "measurements": {
+        "failed_handshakes": 0,
+        "handshakes": 44053,
+        "handshakes_per_second": 3671.0833333333335,
+        "incomplete_handshakes": 32
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "quic-go",
+      "started_at": "2027-01-01T23:14:47.850825+00:00",
+      "status": "success",
+      "test": "handshake"
+    },
+    {
+      "build_info": {
+        "client": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        },
+        "server": {
+          "architecture": "arm64",
+          "built_at": "2027-01-01T22:47:27Z",
+          "implementations": {
+            "msquic": {
+              "commit": "26aef1155cc92466bd1d9e462343737dc1dcb36a",
+              "cxx_version": "15.2.0"
+            },
+            "quic-go": {
+              "commit": "16bb361ebd6c207190b0f71eb02ccd7081aa0fbf",
+              "go_version": "go1.27.5",
+              "perf_commit": "d5ec772c96fe4892d32369a48cfd31804438eb2b"
+            }
+          },
+          "perf_dashboard_commit": "5f573411b3d26cb554c39153686645cf67cc3629",
+          "schema_version": 1
+        }
+      },
+      "client_implementation": "quic-go",
+      "measurements": {
+        "failed_handshakes": 0,
+        "handshakes": 42487,
+        "handshakes_per_second": 3540.5833333333335,
+        "incomplete_handshakes": 32
+      },
+      "parameters": {
+        "certificate": "ECDSA P-384",
+        "cipher_suite": "TLS_AES_128_GCM_SHA256",
+        "concurrency": 32,
+        "duration_seconds": 12,
+        "key_exchange": "X25519MLKEM768",
+        "network": "private"
+      },
+      "qlog": false,
+      "quic_go_variant": "master",
+      "server_implementation": "quic-go",
+      "started_at": "2027-01-01T23:15:23.813447+00:00",
+      "status": "success",
+      "test": "handshake"
+    }
+  ]
+}
